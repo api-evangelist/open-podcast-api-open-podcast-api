@@ -72,7 +72,7 @@ The Open Podcast API is an initiative aiming to provide a feature-complete synch
 
 Everything profiled for Open Podcast API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/open-podcast-api-open-podcast-api/](https://apis.io/providers/open-podcast-api-open-podcast-api/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Open Podcast Authentication API](https://apis.io/apis/open-podcast-api-open-podcast-api/authentication-api/) — Authenticate users against an Open Podcast compliant server, establishing the session used for subsequent subscription, action, and device endpoints.
 - [Open Podcast Subscriptions API](https://apis.io/apis/open-podcast-api-open-podcast-api/subscriptions-api/) — Synchronize a user's podcast subscriptions across clients, including adding and removing feed URLs and retrieving the current subscription set per device.
@@ -80,55 +80,78 @@ Everything profiled for Open Podcast API is published on APIs.io rather than in 
 - [Open Podcast Devices API](https://apis.io/apis/open-podcast-api-open-podcast-api/devices-api/) — Register and manage the devices a user syncs from, allowing servers to track per-device subscription state and last-sync timestamps.
 - [Open Podcast Favorites API](https://apis.io/apis/open-podcast-api-open-podcast-api/favorites-api/) — Synchronize a user's favorited episodes across clients so that liked or starred items remain consistent regardless of which app or device the user is on.
 - [Open Podcast Queue API](https://apis.io/apis/open-podcast-api-open-podcast-api/queue-api/) — Synchronize the user's playback queue (up-next list) across clients, including ordering, additions, and removals of episodes.
+- [Open Podcast API API](https://apis.io/apis/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-api/) — Open Podcast API API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-20); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1DeletionsIdResponse](https://apis.io/schemas/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-get-v1-deletions-id-response/)
+- [GetV1SubscriptionsGuidResponse](https://apis.io/schemas/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-get-v1-subscriptions-guid-response/)
+- [GetV1SubscriptionsResponse](https://apis.io/schemas/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-get-v1-subscriptions-response/)
+- [PatchV1SubscriptionsGuidResponse](https://apis.io/schemas/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-patch-v1-subscriptions-guid-response/)
+- [PostFeed1Response](https://apis.io/schemas/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-post-feed1-response/)
+- [PostV1SubscriptionsRequest](https://apis.io/schemas/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-post-v1-subscriptions-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Open Podcast Api Open Podcast Api Context](https://apis.io/jsonld/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Open Podcast API API Rules](https://apis.io/rules/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Open Podcast Api Open Podcast Api Domain Security](https://apis.io/security/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-domain-security/)
+- [Open Podcast API Domain Security](https://apis.io/security/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Open Podcast Api Open Podcast Api Plans Pricing](https://apis.io/plans/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-plans-pricing/)
+- [Open Podcast API Plans Pricing](https://apis.io/plans/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Open Podcast Api Open Podcast Api Rate Limits](https://apis.io/rate-limits/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-rate-limits/)
+- [Open Podcast API Rate Limits](https://apis.io/rate-limits/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Open Podcast Api Open Podcast Api Finops](https://apis.io/finops/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-finops/)
+- [Open Podcast API Finops](https://apis.io/finops/open-podcast-api-open-podcast-api/open-podcast-api-open-podcast-api-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://openpodcastapi.org/)
-- [Documentation](https://openpodcastapi.org/)
 - [GitHub](https://github.com/openpodcastapi)
 
 ## API Evangelist rating
 
-**Kin Score 10.7** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 9.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 14.3 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -153,8 +176,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-podcast-api-open-podcast-api/](https://apis.io/providers/open-podcast-api-open-podcast-api/).
 
